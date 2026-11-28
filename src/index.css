@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --color-gold: #b8860b;
+  --color-gold-muted: color-mix(in oklab, #b8860b 18%, transparent);
+  --color-surface: #ffffff;
+  --color-surface-2: #f8f7f4;
+  --color-ink: #1a1814;
+  --color-muted: #6b6560;
+  --color-border: #e5e2dc;
+  --color-best: #166534;
+  --color-best-bg: #dcfce7;
+}
+
+@media (prefers-color-scheme: dark) {
+  @theme {
+    --color-surface: #14130f;
+    --color-surface-2: #1c1b17;
+    --color-ink: #f5f3ef;
+    --color-muted: #a8a29e;
+    --color-border: #2e2c28;
+    --color-best-bg: #14532d;
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100svh;
+  font-family: var(--font-sans);
+  background: var(--color-surface-2);
+  color: var(--color-ink);
+}
+
+#root {
+  min-height: 100svh;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

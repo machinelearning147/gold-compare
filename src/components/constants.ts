@@ -1,0 +1,1 @@
+export const WEIGHT_PRESETS = [5, 8, 10, 10.5, 11, 12] as const;
