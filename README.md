@@ -3,7 +3,7 @@
 Generic gold jewellery price calculator and **peer scenario comparison** dashboard. All vendor names, rates, making charges, and discounts are configurable. Nothing is tied to a real jeweller brand.
 
 **Live app:** [https://gold-compare-phi.vercel.app](https://gold-compare-phi.vercel.app)  
-Pushes to `main` on GitHub should auto-deploy when the repo is linked in Vercel.
+Repo and hosting use the **machinelearning147** GitHub account. Auto-deploy setup: [docs/VERCEL_GIT.md](docs/VERCEL_GIT.md).
 
 **Source:** [github.com/machinelearning147/gold-compare](https://github.com/machinelearning147/gold-compare)
 
