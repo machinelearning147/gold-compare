@@ -2,7 +2,11 @@
 
 Generic gold jewellery price calculator and **peer scenario comparison** dashboard. All vendor names, rates, making charges, and discounts are configurable. Nothing is tied to a real jeweller brand.
 
-Sibling project: [GoldWise](../goldwise/) (full quotation workflow with BIS checks and extra charges).
+**Live app:** [https://gold-compare-phi.vercel.app](https://gold-compare-phi.vercel.app)
+
+**Source:** [github.com/machinelearning147/gold-compare](https://github.com/machinelearning147/gold-compare)
+
+Sibling project: GoldWise in the parent repo (full quotation workflow with BIS checks and extra charges).
 
 ## Run locally
 
